@@ -10,6 +10,8 @@ analytics work** (UAE / Gulf and international).
 
 📍 Pakistan · 📫 **atifarif598@gmail.com** · 🔬 [ORCID](https://orcid.org/0000-0001-8563-0375)
 
+▶️ **Try a live dashboard:** [UAE Sales Analytics (Streamlit)](https://uhvcw2pktadjl2y6ujrapp9.streamlit.app/)
+
 ---
 
 ## 🧰 Skills
@@ -30,7 +32,7 @@ analytics work** (UAE / Gulf and international).
 |---------|--------------|-------|
 | 🐍 **[Sales Analysis (Python)](https://github.com/atifarif-data-analyst/Sales-Analysis-Python)** | Full pipeline: cleaning → KPIs → EDA → segmentation, market-basket & predictive modelling. Finds ~29% of customers drive ~62% of revenue. | Python · scikit-learn |
 | 🍫 **[AdventureWorks Chocolate](https://github.com/atifarif-data-analyst/AdventureWorks-Chocolate)** | 31 beginner→advanced SQL queries answering real business questions — margin analysis reveals top sellers aren't top earners; quantified profit recommendations. | SQL · Python |
-| 🇦🇪 **[UAE Market Sales Analytics](https://github.com/atifarif-data-analyst/UAE_Market_Sales_Analytics)** | Interactive Streamlit dashboard on UAE digital-services sales with year/city filters, KPI tracking, and Plotly visuals. | Streamlit · Plotly |
+| 🇦🇪 **[UAE Market Sales Analytics](https://github.com/atifarif-data-analyst/UAE_Market_Sales_Analytics)** · **[▶ Live demo](https://uhvcw2pktadjl2y6ujrapp9.streamlit.app/)** | Interactive Streamlit dashboard on UAE digital-services sales with year/city filters, KPI tracking, and Plotly visuals. **Live & clickable.** | Streamlit · Plotly |
 | 👟 **[Footwear Retail Sales Analysis](https://github.com/atifarif-data-analyst/Footwear-Retail-Sales-Analysis)** | Power BI dashboard on PKR 53.6M across 3,149 transactions (2022–2024) — brands, regions, and payment behaviour with time-intelligence DAX. | Power BI · DAX |
 | 👥 **[HR Workforce Analytics](https://github.com/atifarif-data-analyst/HR-Workforce-Analytics-Dashboard)** | Workforce, salary, and attrition dashboard for 311 employees using DAX, drill-through, and dynamic insights. | Power BI · DAX |
 | 📈 **[UAE Sales Forecasting](https://github.com/atifarif-data-analyst/UAE_Sales_Forecasting)** | Holt-Winters time-series forecast with seasonal analysis, honest backtesting, and uncertainty bands. | Python · statsmodels |
@@ -59,4 +61,3 @@ question-driven approach come from.
 ---
 
 📫 **Let's work together:** atifarif598@gmail.com
-
