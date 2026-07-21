@@ -50,13 +50,10 @@ analytics work** (UAE / Gulf and international).
 
 ---
 
-## 🔬 Beyond analytics
+## 🔬 Beyond analytic
 
-Alongside data work I'm a physicist with international peer-reviewed publications
-in theoretical cosmology and quantum field theory
-([ORCID](https://orcid.org/0000-0001-8563-0375)) and ~17 years of college-level
-teaching. That research background is where the analytical rigour and
-question-driven approach come from.
+Alongside my work in data analytics, I am a physicist with extensive experience analyzing experimental data from heavy-ion collision experiments at CERN (the European Organization for Nuclear Research), as well as astrophysics and cosmology datasets. I have authored international peer-reviewed research publications (ORCID: https://orcid.org/0000-0001-8563-0375). This research background has shaped my analytical rigor, scientific mindset, and question-driven approach to solving complex, data-intensive problems.
+
 
 ---
 
